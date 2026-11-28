@@ -13,8 +13,7 @@ A browser-based VS Code environment powered by code-server, ready to deploy on R
 3. Select Docker runtime.
 4. Add environment variable:
 
-| Variable |     | Value |
-| `PASSWORD` | Your login password |
+Variable:- | `PASSWORD` | Your login password |
 
 5. Deploy and open your Render URL.
 

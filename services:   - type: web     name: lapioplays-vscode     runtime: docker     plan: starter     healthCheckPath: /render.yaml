@@ -1,9 +1,0 @@
-services:
-  - type: web
-    name: lapioplays-vscode
-    runtime: docker
-    plan: starter
-    healthCheckPath: /
-    envVars:
-      - key: PASSWORD
-        sync: false
